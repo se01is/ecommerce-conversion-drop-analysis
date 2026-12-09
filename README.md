@@ -46,5 +46,4 @@ Python · pandas · NumPy · SciPy (Shapiro–Wilk, Levene, ANOVA, Kolmogorov–
 pip install pandas numpy scipy statsmodels openpyxl
 jupyter notebook E-commerce_project.ipynb
 ```
-Put the three Excel files in a `data/` folder next to the notebook.
 
